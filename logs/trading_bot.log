@@ -1,0 +1,23 @@
+2026-06-08 21:38:02,994 | INFO    | trading_bot | ORDER REQUEST  | symbol=BTCUSDT side=BUY type=MARKET quantity=0.0010
+2026-06-08 21:38:03,395 | INFO    | trading_bot | ORDER RESPONSE | orderId=14508249644 status=NEW executedQty=0.0000
+2026-06-08 21:38:38,135 | INFO    | trading_bot | ORDER REQUEST  | symbol=BTCUSDT side=BUY type=MARKET quantity=0.0010
+2026-06-08 21:38:38,281 | INFO    | trading_bot | ORDER RESPONSE | orderId=14508271380 status=NEW executedQty=0.0000
+2026-06-08 21:38:39,353 | INFO    | trading_bot | ORDER REQUEST  | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.0010 price=105000.00 timeInForce=GTC
+2026-06-08 21:38:39,481 | INFO    | trading_bot | ORDER RESPONSE | orderId=14508271841 status=NEW executedQty=0.0000
+2026-06-08 21:38:40,844 | INFO    | trading_bot | ORDER REQUEST  | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.0010 price=100000.00 timeInForce=GTC
+2026-06-08 21:38:40,979 | INFO    | trading_bot | ORDER RESPONSE | orderId=14508272519 status=NEW executedQty=0.0000
+2026-06-08 21:38:40,979 | INFO    | trading_bot | ORDER REQUEST  | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.0010 price=102500.00 timeInForce=GTC
+2026-06-08 21:38:41,111 | INFO    | trading_bot | ORDER RESPONSE | orderId=14508272569 status=NEW executedQty=0.0000
+2026-06-08 21:38:41,111 | INFO    | trading_bot | ORDER REQUEST  | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.0010 price=105000.00 timeInForce=GTC
+2026-06-08 21:38:41,245 | INFO    | trading_bot | ORDER RESPONSE | orderId=14508272601 status=NEW executedQty=0.0000
+2026-06-08 21:38:47,261 | INFO    | trading_bot | ORDER REQUEST  | symbol=BTCUSDT side=BUY type=MARKET quantity=0.0010
+2026-06-08 21:38:47,599 | INFO    | trading_bot | ORDER RESPONSE | orderId=14508278246 status=NEW executedQty=0.0000
+2026-06-08 21:38:48,793 | ERROR   | trading_bot | Invalid input/config: Price 0.00 is below the minimum 261.10 for BTCUSDT.
+2026-06-08 21:38:49,943 | ERROR   | trading_bot | Invalid input/config: LIMIT orders require --price.
+2026-06-08 21:41:22,975 | DEBUG   | trading_bot | Fetching futures exchangeInfo
+2026-06-08 21:41:23,448 | INFO    | trading_bot | ORDER REQUEST  | symbol=BTCUSDT side=BUY type=MARKET quantity=0.0010
+2026-06-08 21:41:23,794 | INFO    | trading_bot | ORDER RESPONSE | orderId=14508399939 status=NEW executedQty=0.0000
+2026-06-08 21:41:23,795 | DEBUG   | trading_bot | RAW RESPONSE   | {'orderId': 14508399939, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'sj1Be0raZclbzPvBq4Hn27', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780935083729}
+2026-06-08 21:41:24,010 | ERROR   | trading_bot | Invalid input/config: Unknown symbol 'INVALIDPAIR' on Futures Testnet.
+2026-06-08 21:41:26,076 | ERROR   | trading_bot | Invalid input/config: MARKET orders do not accept --price.
+2026-06-08 21:41:27,821 | ERROR   | trading_bot | Invalid input/config: Quantity 1E-7 rounds to 0.0000, below the minimum 0.0001 for BTCUSDT.
