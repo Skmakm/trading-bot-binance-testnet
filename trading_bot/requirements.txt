@@ -1,0 +1,2 @@
+# Python 3.13+ required.
+python-binance==1.0.19

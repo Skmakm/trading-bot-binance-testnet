@@ -1,0 +1,15 @@
+# Runtime logs. Whitelist the real order logs you capture as deliverables, e.g.:
+#   !logs/real_market_order.log
+#   !logs/real_limit_order.log
+logs/*.log
+logs/*.log.*
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
